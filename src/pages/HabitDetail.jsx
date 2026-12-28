@@ -213,7 +213,7 @@ export default function HabitDetail({ habits, logCompletion, toggleRestDay }) {
           Mark Undone
         </button>
         <button onClick={() => toggleRestDay(currentHabit.id, logDate)}>
-          Mark today as rest day
+          Mark as rest day
         </button>
       </div>
     </>
