@@ -1,5 +1,5 @@
 import { Routes, Route, Link } from "react-router";
-import Home from "./pages/home";
+import Home from "./pages/Home";
 import AddHabit from "./pages/AddHabit";
 import HabitDetail from "./pages/HabitDetail";
 import { useState, useEffect } from "react";
